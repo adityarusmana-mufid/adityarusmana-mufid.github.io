@@ -629,6 +629,28 @@ main {
     background: var(--bg-secondary);
 }
 
+.arknights {
+    background: var(--bg-secondary);
+}
+
+.arknights-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.arknights-content p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 1.25rem;
+}
+
+.arknights-content p:last-child {
+    margin-bottom: 0;
+}
+
 .bounty-content {
     text-align: center;
 }
